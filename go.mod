@@ -7,7 +7,7 @@ require (
 	github.com/aws/aws-cdk-go/awscdk/v2 v2.278.0
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go-v2 v1.49.0
-	github.com/aws/aws-sdk-go-v2/config v1.33.25
+	github.com/aws/aws-sdk-go-v2/config v1.33.26
 	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.5
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.352.0
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.3

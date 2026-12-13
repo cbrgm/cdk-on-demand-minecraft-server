@@ -8,11 +8,11 @@ require (
 	github.com/aws/aws-lambda-go v1.55.1
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.29
-	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.92.6
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.352.1
-	github.com/aws/aws-sdk-go-v2/service/ecs v1.106.4
-	github.com/aws/aws-sdk-go-v2/service/route53 v1.73.4
-	github.com/aws/aws-sdk-go-v2/service/sns v1.48.4
+	github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.0
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.353.0
+	github.com/aws/aws-sdk-go-v2/service/ecs v1.107.0
+	github.com/aws/aws-sdk-go-v2/service/route53 v1.74.0
+	github.com/aws/aws-sdk-go-v2/service/sns v1.49.0
 	github.com/aws/constructs-go/constructs/v10 v10.8.1
 	github.com/aws/jsii-runtime-go v1.143.0
 	github.com/shirou/gopsutil v3.21.11+incompatible

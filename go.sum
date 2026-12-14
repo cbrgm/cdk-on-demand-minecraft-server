@@ -26,8 +26,8 @@ github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.16 h1:LEhELbIU8qL81hDd0XZDVkD+VxF
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.16/go.mod h1:RYdbHbRBE+qDn85t+mNcuwXWXHC7WGisD8j078jnQ6Y=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.0 h1:4Q4ULD/CAulhftu6R/GRIsM5VcZsn6mhLEMCDKQHj9s=
 github.com/aws/aws-sdk-go-v2/service/cloudwatchlogs v1.93.0/go.mod h1:pkyB5CVVlsUQizrg4YNkjXObLvvFfesHGSBU8l30OYo=
-github.com/aws/aws-sdk-go-v2/service/ec2 v1.353.0 h1:uBBK60w+960+utQc+b1wuOCco/PCz8EJx3ViDiI7CUk=
-github.com/aws/aws-sdk-go-v2/service/ec2 v1.353.0/go.mod h1:3xbRIBGZ3YlC119xPhTAVlwJYjnk4soJbEXWAXkWZvQ=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.354.0 h1:YD8ki6ntaY990KEz6ngGhhXAqgemXmtG7vLaTIIrspI=
+github.com/aws/aws-sdk-go-v2/service/ec2 v1.354.0/go.mod h1:3xbRIBGZ3YlC119xPhTAVlwJYjnk4soJbEXWAXkWZvQ=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.107.0 h1:osB1oD6zOAo6LwAqii+gSYSp6INENf8zcIzes/kS7xU=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.107.0/go.mod h1:IZy3M8sMOldNMkbSHtSyqImxxMEjsQC7DlYVI4uaC/U=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.28 h1:Bqcy3mjd+odq9I2eupgD+ICrIPVY3v4q+n6pulp4Ds0=

@@ -4,8 +4,8 @@ github.com/alexflint/go-arg v1.6.1 h1:uZogJ6VDBjcuosydKgvYYRhh9sRCusjOvoOLZopBln
 github.com/alexflint/go-arg v1.6.1/go.mod h1:nQ0LFYftLJ6njcaee0sU+G0iS2+2XJQfA8I062D0LGc=
 github.com/alexflint/go-scalar v1.2.0 h1:WR7JPKkeNpnYIOfHRa7ivM21aWAdHD0gEWHCx+WQBRw=
 github.com/alexflint/go-scalar v1.2.0/go.mod h1:LoFvNMqS1CPrMVltza4LvnGKhaSpc3oyLEBUZVhhS2o=
-github.com/aws/aws-cdk-go/awscdk/v2 v2.278.0 h1:HXVloXQEIxWgcSKm6hdusnmLw6qE8FCV3aXhgj2aHhw=
-github.com/aws/aws-cdk-go/awscdk/v2 v2.278.0/go.mod h1:jRFznolbKAr7QYa2NXqCd+8qP21SUD4MCVIGz9caa5s=
+github.com/aws/aws-cdk-go/awscdk/v2 v2.279.0 h1:IUODo7NWwmb5m8PIqYrAaZvA+B4gYAP+x/21gjsvr9w=
+github.com/aws/aws-cdk-go/awscdk/v2 v2.279.0/go.mod h1:OEl9gGDLhfHmbNwmT0bEwk71r4zjRKSAjb5V/4yCtRw=
 github.com/aws/aws-lambda-go v1.55.1 h1:We2cCp4BwqqH/JW+bEEo1FhgG71rslvjfi4y7KmlrR0=
 github.com/aws/aws-lambda-go v1.55.1/go.mod h1:V+NzkHNR6vBC8C1PDloqSLE+7jYWFiPvJJFiCiTm8nE=
 github.com/aws/aws-sdk-go-v2 v1.49.1 h1:JzGbKNAFBhJKsO0zT6XjHwOGtKpWU2WoQBA9frs/8Qg=
@@ -52,12 +52,12 @@ github.com/aws/jsii-runtime-go v1.143.0 h1:vkE6TgcFy1RseVQ7CjJJJ2hMOr5pEIz+scv6D
 github.com/aws/jsii-runtime-go v1.143.0/go.mod h1:eIuTZFOjGjty4/FplcCbnxlYdb9Zmvu+uNWcLkneeKQ=
 github.com/aws/smithy-go v1.29.0 h1:Ab/tU0YZ/n8dgnbV9LOit9rB1HXhL8/yNVt4akZLasc=
 github.com/aws/smithy-go v1.29.0/go.mod h1:YE2RhdIuDbA5E5bTdciG9KrW3+TiEONeUWCqxX9i1Fc=
-github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.297 h1:5Xytma3+/Gi0aYVr5oP/1UcjP6VtTRYcCm3iDC7bL/o=
-github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.297/go.mod h1:eORb96/agV89dCS6wj2tAuWWcioRPbdy2TnEIAog5jc=
+github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.298 h1:XLVeR9N6VSSg9eRw6pxUKEY/gIMkDFQ9uyAO0Mnraj0=
+github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.298/go.mod h1:pzA27uBKndNyqJwgt6FmxrQs7GVNa/gwhs7o8L6r0FQ=
 github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2 v2.1.3 h1:ufn51b4j3xx0d17VOVvWTRATdBd1T9GcCUWSlDit94U=
 github.com/cdklabs/awscdk-asset-node-proxy-agent-go/nodeproxyagentv6/v2 v2.1.3/go.mod h1:JL7Rnt+uf8lWFECFSNlTrQBOikkumS+eBH05pHMUE38=
-github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55 v55.6.0 h1:6lAhoODRg7NS0Bc+xkzfU3PIyKez5Q+ZIOgirl7+cAE=
-github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55 v55.6.0/go.mod h1:CIxJkasps3Km8gGun5cOTvR1s+P/3aKgEVXGz0dZzOI=
+github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55 v55.7.0 h1:8of7c4YYRz3iBqQCz/uL2xfn3aNpuzi8AEw6PisrqZE=
+github.com/cdklabs/cloud-assembly-schema-go/awscdkcloudassemblyschema/v55 v55.7.0/go.mod h1:CIxJkasps3Km8gGun5cOTvR1s+P/3aKgEVXGz0dZzOI=
 github.com/davecgh/go-spew v1.1.1/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/fatih/color v1.19.0 h1:Zp3PiM21/9Ld6FzSKyL5c/BULoe/ONr9KlbYVOfG8+w=
 github.com/fatih/color v1.19.0/go.mod h1:zNk67I0ZUT1bEGsSGyCZYZNrHuTkJJB+r6Q9VuMi0LE=

@@ -48,8 +48,8 @@ github.com/aws/aws-sdk-go-v2/service/sts v1.57.2 h1:uc7f5ELDSbtnQfkionOCP+HiFoUH
 github.com/aws/aws-sdk-go-v2/service/sts v1.57.2/go.mod h1:ka//rO0yb3zlbMV0nZrVBdfGjhUFIwOw+ItW3Wb7f6M=
 github.com/aws/constructs-go/constructs/v10 v10.8.1 h1:3v8GKrQxzvAO3FZqtk9W81NANq3aINvVf/+xFkdNQgc=
 github.com/aws/constructs-go/constructs/v10 v10.8.1/go.mod h1:UK5AwSnhkq3F8CUVRn7bgsm5ntL/kwokzaze8dHBGBI=
-github.com/aws/jsii-runtime-go v1.144.0 h1:6RuracrmZ43xocnCwg7SBJn+gK5Wt7ORFtja+QNx7nU=
-github.com/aws/jsii-runtime-go v1.144.0/go.mod h1:RBclAut6QKTQad8Xfqg0zLKfZ2TQTAlyP/nndiJo8/A=
+github.com/aws/jsii-runtime-go v1.145.0 h1:Fi14W4STr0NDBOm9ZuFP8iFy8PCbODSOO/6Dv5y/HXo=
+github.com/aws/jsii-runtime-go v1.145.0/go.mod h1:RBclAut6QKTQad8Xfqg0zLKfZ2TQTAlyP/nndiJo8/A=
 github.com/aws/smithy-go v1.31.2 h1:jJrhCt04FIToGIgaGlXMXSyT1i0UZ5jYTrQ561hCm9Y=
 github.com/aws/smithy-go v1.31.2/go.mod h1:ETKfyR6YQKD5kMM7NCLBFaL1TuQ+X9hLTHdy8IM7JTg=
 github.com/cdklabs/awscdk-asset-awscli-go/awscliv1/v2 v2.2.298 h1:XLVeR9N6VSSg9eRw6pxUKEY/gIMkDFQ9uyAO0Mnraj0=
